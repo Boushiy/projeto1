@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Foxy - Beleza, crochê e criatividade para valorizar seu estilo e empoderamento feminino." />
+  <title>Foxy</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Estilo CSS -->
+  <link rel="stylesheet" href="style-loja.css" />
+
+  <!-- FontAwesome Ícones -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous" defer></script>
+</head>
+<body>
+  <!-- 🔝 Navbar -->
+  <header class="navbar">
+    <div class="navbar-container">
+      <h1 class="logo"><a href="index.html">Foxy</a></h1>
+
+      <!-- Button Carrinho -->
+<button id="abrir-carrinho" class="btn-carrinho">
+  🛒 Meu Carrinho <span id="badge-carrinho">0</span>
+  <span id="total-navbar" class="total-navbar">R$ 0,00</span>
+</button>
+
+    </div>
+  </header>
+
+  <!-- 🏠 Hero Section -->
+  <section class="home-section">
+    <h2>Seja bem-vinda ao universo Foxy!</h2>
+    <p>Beleza, crochê e empoderamento feminino em um só lugar. Escolha o que realça seu estilo e transforme seu dia!</p>
+  </section>
+
+  <!-- 📸 Galeria de Fotos -->
+<section id="fotos" class="gallery-section">
+  <div class="container">
+    <h2>Loja</h2>
+    <div class="gallery" role="list">
+      
+      <figure role="listitem" class="product-item">
+        <img src="modelo1.jpg" alt="Trabalho em crochê 1" />
+        <figcaption>Tubarãozinho de Crochê</figcaption>
+        <p>Valor: R$ 120,00</p>
+        <p>Estoque: 10 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+      
+      <figure role="listitem" class="product-item">
+        <img src="modelo2.jpg" alt="Trabalho em crochê 2" />
+        <figcaption>Tartaruga de Crochê</figcaption>
+        <p>Valor: R$ 95,00</p>
+        <p>Estoque: 5 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+      
+      <figure role="listitem" class="product-item">
+        <img src="modelo3.jpg" alt="Maquiagem delicada 1" />
+        <figcaption>Rosa de Crochê</figcaption>
+        <p>Valor: R$ 150,00</p>
+        <p>Estoque: 8 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+      
+      <figure role="listitem" class="product-item">
+        <img src="modelo4.jpg" alt="Maquiagem delicada 2" />
+        <figcaption>Coelho de Crochê</figcaption>
+        <p>Valor: R$ 130,00</p>
+        <p>Estoque: 12 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+
+      <!-- Segunda Fila -->
+ 
+        <figure role="listitem" class="product-item">
+        <img src="modelo1.jpg" alt="Trabalho em crochê 1" />
+        <figcaption>Trabalho em crochê 1</figcaption>
+        <p>Valor: R$ 120,00</p>
+        <p>Estoque: 10 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+      
+      <figure role="listitem" class="product-item">
+        <img src="modelo2.jpg" alt="Trabalho em crochê 2" />
+        <figcaption>Trabalho em crochê 2</figcaption>
+        <p>Valor: R$ 95,00</p>
+        <p>Estoque: 5 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+      
+      <figure role="listitem" class="product-item">
+        <img src="modelo3.jpg" alt="Maquiagem delicada 1" />
+        <figcaption>Maquiagem delicada 1</figcaption>
+        <p>Valor: R$ 150,00</p>
+        <p>Estoque: 8 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+      
+      <figure role="listitem" class="product-item">
+        <img src="modelo4.jpg" alt="Maquiagem delicada 2" />
+        <figcaption>Maquiagem delicada 2</figcaption>
+        <p>Valor: R$ 130,00</p>
+        <p>Estoque: 12 unidades</p>
+        <button class="btn-buy" type="button">Comprar</button>
+      </figure>
+
+      
+    </div>
+  </div>
+</section>
+
+<!-- Carrinho -->
+ <div id="cart-modal" class="modal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h2>Seu Carrinho</h2>
+    <div id="cart-items"></div>
+    <p id="total-modal" class="total-modal">Total: R$ 0,00</p>
+    <button id="clear-cart">Limpar Carrinho</button>
+
+        <button id="confirmar-compra" style="margin-top: 1rem; background: #28a745; color: white; border: none; padding: 0.5rem 1rem; cursor: pointer; border-radius: 5px;">
+      Confirmar Compra
+    </button>
+
+  </div>
+</div>
+
+  <!-- 🦶 Rodapé -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Encanto Feminino. Todos os direitos reservados.</p>
+      <p>Email: <a href="mailto:encantofeminino@contato.com">encantofeminino@contato.com</a> |
+         Telefone: (11) 91234-5678</p>
+      <p>Endereço: Rua das Flores, 123 - São Paulo, SP</p>
+
+      <div class="social-icons" role="navigation" aria-label="Redes sociais">
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook" rel="noopener noreferrer">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="script-loja.js" defer></script>
+</body>
+</html>

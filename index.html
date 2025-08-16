@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Foxy - Beleza, crochê e criatividade para valorizar seu estilo e empoderamento feminino." />
+  <title>Foxy</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Estilo CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- FontAwesome Ícones -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous" defer></script>
+</head>
+<body>
+  <!-- 🔝 Navbar -->
+  <header class="navbar">
+    <div class="navbar-container">
+      <h1 class="logo">Foxy</h1>
+      <nav aria-label="Menu principal">
+        <ul class="nav-links">
+          <li><a href="#home" aria-current="page">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#fotos">Fotos</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 🏠 Home -->
+  <section id="home" class="home-section">
+    <div class="container">
+      <h2>Bem-vindo à Foxy</h2>
+      <p>Seu espaço para beleza, crochê e muito mais!</p>
+    </div>
+  </section>
+
+  <!-- 💡 Sobre Nós -->
+  <section id="sobre" class="about-section">
+    <div class="container">
+      <h2>Sobre Nós</h2>
+      <p>
+        Somos apaixonadas por crochê, maquiagem e empoderamento feminino.
+        Nosso objetivo é trazer beleza e criatividade para o seu dia a dia.
+        Acreditamos que cada peça feita à mão e cada detalhe da beleza realça
+        o poder da feminilidade. Inspiradas pelo amor, dedicação e autenticidade,
+        criamos conteúdos e produtos para valorizar o seu estilo.
+      </p>
+    </div>
+  </section>
+
+  <!-- 📸 Galeria de Fotos -->
+  <section id="fotos" class="gallery-section">
+    <div class="container">
+      <h2>Galeria de Fotos</h2>
+      <div class="gallery" role="list">
+        <figure role="listitem">
+          <img src="modelo1.jpg" alt="Trabalho em crochê 1" />
+          <figcaption>Trabalho em crochê 1</figcaption>
+        </figure>
+        <figure role="listitem">
+          <img src="modelo2.jpg" alt="Trabalho em crochê 2" />
+          <figcaption>Trabalho em crochê 2</figcaption>
+        </figure>
+        <figure role="listitem">
+          <img src="modelo3.jpg" alt="Maquiagem delicada 1" />
+          <figcaption>Maquiagem delicada 1</figcaption>
+        </figure>
+        <figure role="listitem">
+          <img src="modelo4.jpg" alt="Maquiagem delicada 2" />
+          <figcaption>Maquiagem delicada 2</figcaption>
+        </figure>
+      </div>
+    </div>
+
+      <div class="buy-link-wrapper">
+  <a href="loja.html" class="buy-link">Acessar Loja</a>
+</div>
+
+  </section>
+
+
+
+  <!-- 🗣️ Depoimentos -->
+ <section id="depoimentos" class="testimonials-section" aria-label="Depoimentos de clientes">
+  <div class="container">
+    <h2>Depoimentos</h2>
+    <div class="testimonials">
+      <blockquote tabindex="0">
+        <p>Adorei os trabalhos em crochê, são lindos e super delicados! Recomendo muito.</p>
+        <footer>— Ana Clara</footer>
+      </blockquote>
+      <blockquote tabindex="0">
+        <p>A maquiagem feita aqui realçou minha beleza natural, fiquei muito feliz com o resultado.</p>
+        <footer>— Maria Fernanda</footer>
+      </blockquote>
+      <blockquote tabindex="0">
+        <p>Além da qualidade, o atendimento é excelente. Me sinto valorizada e empoderada.</p>
+        <footer>— Júlia Santos</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+
+  <!-- 📞 Contato -->
+  <section id="contato" class="contact-section">
+    <div class="container">
+      <h2>Contato</h2>
+      <form class="contact-form" aria-label="Formulário de contato" novalidate>
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+
+        <label for="email">Seu e-mail</label>
+        <input type="email" id="email" name="email" placeholder="Seu e-mail" required />
+
+        <label for="telefone">Seu telefone</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="Seu telefone" />
+
+        <label for="mensagem">Sua mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+
+        <div class="form-buttons">
+          <button type="reset">Limpar</button>
+          <button type="submit">Enviar</button>
+        </div>
+
+        <p class="form-feedback" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 🦶 Rodapé -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Encanto Feminino. Todos os direitos reservados.</p>
+      <p>Email: <a href="mailto:encantofeminino@contato.com">encantofeminino@contato.com</a> |
+         Telefone: (11) 91234-5678</p>
+      <p>Endereço: Rua das Flores, 123 - São Paulo, SP</p>
+
+      <div class="social-icons" role="navigation" aria-label="Redes sociais">
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook" rel="noopener noreferrer">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
